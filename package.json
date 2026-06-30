@@ -1,0 +1,26 @@
+{
+  "name": "mycoin-swap",
+  "version": "1.0.0",
+  "description": "Uniswap-style swap dApp for MyCoin on Sepolia testnet",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:mycoin": "hardhat run scripts/01-deploy-mycoin.js --network sepolia",
+    "deploy:tusd": "hardhat run scripts/02-deploy-tusd.js --network sepolia",
+    "deploy:dex": "hardhat run scripts/03-deploy-dex.js --network sepolia",
+    "add-liquidity": "hardhat run scripts/04-add-liquidity.js --network sepolia",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "vite": "^5.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@uniswap/v2-core": "1.0.1",
+    "@uniswap/v2-periphery": "1.1.0-beta.0",
+    "ethers": "^6.11.0"
+  }
+}
